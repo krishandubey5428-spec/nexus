@@ -48,10 +48,10 @@
   --panel-border: #2a2a2a;
 
   /* Map */
-  --map-bg: #020a08;
-  --map-grid: #0a2a20;
-  --map-country: #0a2018;
-  --map-stroke: #0f5040;
+  --map-bg: #010308;
+  --map-grid: #0a1a2a;
+  --map-country: #0a1520;
+  --map-stroke: #0f3050;
 
   /* Font stack */
   --font-mono: 'SF Mono', 'Monaco', 'Cascadia Code', 'Fira Code', 'DejaVu Sans Mono', 'Liberation Mono', monospace;
